@@ -1,4 +1,9 @@
+# DENNING GICHABA NDEGE
+# gichabadenning@gmail.com
+
 # Application Workflow Tracker
+
+
 
 A full-stack web application for tracking applications through a structured lifecycle workflow — from draft creation through review to final approval or rejection.
 
